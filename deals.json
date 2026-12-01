@@ -1,6 +1,6 @@
 {
- "actualizado": "01/12/2026 06:55 UTC",
- "ts": 1796108139,
+ "actualizado": "01/12/2026 07:39 UTC",
+ "ts": 1796110785,
  "descartados": {
   "9:B0FR5J35G9": 1796107903,
   "9:B0DG2VXWD1": 1796107903,
@@ -50,5 +50,22 @@
   "8:B077S3L3J6": 1796107903,
   "9:B08M8QSNVT": 1796108138
  },
- "chollos": []
+ "chollos": [
+  {
+   "clave": "9:B0HPSRBH1X",
+   "asin": "B0HPSRBH1X",
+   "mercado": "ES",
+   "titulo": "Atheewon Reloj Inteligente Hombre Mujer con Llamadas, 1.39\" Militar Smartwatch con 110+ Modos Deportivos,",
+   "precio": 22.99,
+   "antes": 109.36,
+   "descuento": 79,
+   "error": true,
+   "categoria": "Electrónica",
+   "url": "https://www.amazon.es/dp/B0HPSRBH1X",
+   "keepa": "https://keepa.com/#!product/9-B0HPSRBH1X",
+   "stock": 30,
+   "stock_ts": 1796110783,
+   "ventas90": 13
+  }
+ ]
 }
