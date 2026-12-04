@@ -1,6 +1,6 @@
 {
- "actualizado": "04/12/2026 14:06 UTC",
- "ts": 1796393176,
+ "actualizado": "04/12/2026 14:24 UTC",
+ "ts": 1796394251,
  "descartados": {
   "9:B00HF5N3N4": 1796393169,
   "9:B0DG2VVZDY": 1796393169,
@@ -31,7 +31,8 @@
   "4:B0018LF0QE": 1796393169,
   "8:B015QJY33O": 1796393169,
   "8:B00WU6WSYS": 1796393169,
-  "8:B001FF5GMG": 1796393169
+  "8:B001FF5GMG": 1796393169,
+  "3:B0GZRVG927": 1796394250
  },
  "chollos": [
   {
@@ -40,15 +41,14 @@
    "mercado": "ES",
    "titulo": "KIUVKAS Reloj Inteligente Mujer Hombre, 1.95\" Smartwatch con Funciún Llamadas y Recordatorio del Mensaje,",
    "precio": 19.99,
-   "antes": 124.22,
+   "antes": 123.4,
    "descuento": 84,
    "error": true,
    "categoria": "Electrónica",
    "url": "https://www.amazon.es/dp/B0HJ91CPGZ",
    "keepa": "https://keepa.com/#!product/9-B0HJ91CPGZ",
    "stock": 57,
-   "stock_ts": 1796393169,
-   "ventas90": 6
+   "stock_ts": 1796393169
   }
  ]
 }
