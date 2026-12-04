@@ -1,6 +1,6 @@
 {
- "actualizado": "04/12/2026 21:59 UTC",
- "ts": 1796421563,
+ "actualizado": "04/12/2026 22:17 UTC",
+ "ts": 1796422636,
  "descartados": {
   "9:B00HF5N3N4": 1796421553,
   "9:B0DG2VVZDY": 1796421553,
@@ -37,15 +37,30 @@
    "mercado": "ES",
    "titulo": "KIUVKAS Reloj Inteligente Mujer Hombre, 1.95\" Smartwatch con Funciún Llamadas y Recordatorio del Mensaje,",
    "precio": 19.99,
-   "antes": 102.87,
-   "descuento": 81,
+   "antes": 102.05,
+   "descuento": 80,
    "error": true,
    "categoria": "Electrónica",
    "url": "https://www.amazon.es/dp/B0HJ91CPGZ",
    "keepa": "https://keepa.com/#!product/9-B0HJ91CPGZ",
    "stock": 57,
-   "stock_ts": 1796421553,
-   "ventas90": 6
+   "stock_ts": 1796421553
+  },
+  {
+   "clave": "3:B0FG8FY3X6",
+   "asin": "B0FG8FY3X6",
+   "mercado": "DE",
+   "titulo": "[DE] Caffè Corsini – Lavazza A Modo Mio Kompatible Kaffeekapseln Classico Italiano, Kräftiger Geschmack, 300 K",
+   "precio": 21.18,
+   "antes": 84.43,
+   "descuento": 75,
+   "error": true,
+   "categoria": "Lebensmittel & Getränke",
+   "url": "https://www.amazon.de/dp/B0FG8FY3X6",
+   "keepa": "https://keepa.com/#!product/3-B0FG8FY3X6",
+   "stock": 10,
+   "stock_ts": 1796422633,
+   "ventas90": 43
   }
  ]
 }
