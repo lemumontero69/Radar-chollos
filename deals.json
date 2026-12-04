@@ -1,6 +1,6 @@
 {
- "actualizado": "04/12/2026 05:53 UTC",
- "ts": 1796363632,
+ "actualizado": "04/12/2026 06:13 UTC",
+ "ts": 1796364835,
  "descartados": {
   "9:B00HF5N3N4": 1796362314,
   "9:B0DG2VVZDY": 1796362314,
@@ -53,7 +53,8 @@
   "9:B0DV2QFYL2": 1796362314,
   "8:B001FF5GMG": 1796362314,
   "8:B00WU6WSYS": 1796362314,
-  "9:B0GK2S1RWN": 1796363630
+  "9:B0GK2S1RWN": 1796363630,
+  "8:B015QJY33O": 1796364834
  },
  "chollos": [
   {
@@ -62,7 +63,7 @@
    "mercado": "ES",
    "titulo": "KIUVKAS Reloj Inteligente Mujer Hombre, 1.95\" Smartwatch con Funciún Llamadas y Recordatorio del Mensaje,",
    "precio": 19.99,
-   "antes": 146.47,
+   "antes": 145.57,
    "descuento": 86,
    "error": true,
    "categoria": "Electrónica",
