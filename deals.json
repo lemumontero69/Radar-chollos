@@ -1,6 +1,6 @@
 {
- "actualizado": "07/12/2026 10:30 UTC",
- "ts": 1796639407,
+ "actualizado": "07/12/2026 10:35 UTC",
+ "ts": 1796639758,
  "descartados": {
   "9:B0HKWYH4NN": 1796639398,
   "9:B001NJEZAS": 1796639398,
@@ -35,22 +35,5 @@
   "3:B0G3MFL5GF": 1796639398,
   "4:B08PN1PJ2P": 1796639398
  },
- "chollos": [
-  {
-   "clave": "9:B08ZPYVTH5",
-   "asin": "B08ZPYVTH5",
-   "mercado": "ES",
-   "titulo": "ATH - Osmosis Inversa Doméstica 5 Etapas Genius Pro 50 - Original - Con Grifo y Accesorios de Instalación",
-   "precio": 14.95,
-   "antes": 106.67,
-   "descuento": 86,
-   "error": true,
-   "categoria": "Bricolaje y herramientas",
-   "url": "https://www.amazon.es/dp/B08ZPYVTH5",
-   "keepa": "https://keepa.com/#!product/9-B08ZPYVTH5",
-   "stock": 25,
-   "stock_ts": 1796639398,
-   "ventas90": 17
-  }
- ]
+ "chollos": []
 }
