@@ -1,6 +1,6 @@
 {
- "actualizado": "08/12/2026 10:51 UTC",
- "ts": 1796727063,
+ "actualizado": "08/12/2026 11:14 UTC",
+ "ts": 1796728495,
  "descartados": {
   "9:B0DXPS461G": 1796727057,
   "9:B0CSYY2J9J": 1796727057,
@@ -36,31 +36,14 @@
    "mercado": "IT",
    "titulo": "[IT] GLORIOUS GMMK 3 Pro 65% Barebones Kit Custom - US QWERTY",
    "precio": 42.99,
-   "antes": 170.15,
+   "antes": 168.76,
    "descuento": 75,
    "error": true,
    "categoria": "Videogiochi",
    "url": "https://www.amazon.it/dp/B0DCHM3WM7",
    "keepa": "https://keepa.com/#!product/8-B0DCHM3WM7",
    "stock": 3,
-   "stock_ts": 1796727057,
-   "ventas90": 18
-  },
-  {
-   "clave": "3:B0FG8FY3X6",
-   "asin": "B0FG8FY3X6",
-   "mercado": "DE",
-   "titulo": "[DE] Caffè Corsini – Lavazza A Modo Mio Kompatible Kaffeekapseln Classico Italiano, Kräftiger Geschmack, 300 K",
-   "precio": 22.16,
-   "antes": 87.54,
-   "descuento": 75,
-   "error": true,
-   "categoria": "Lebensmittel & Getränke",
-   "url": "https://www.amazon.de/dp/B0FG8FY3X6",
-   "keepa": "https://keepa.com/#!product/3-B0FG8FY3X6",
-   "stock": 10,
-   "stock_ts": 1796727057,
-   "ventas90": 47
+   "stock_ts": 1796727057
   }
  ]
 }
