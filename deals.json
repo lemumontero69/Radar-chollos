@@ -1,6 +1,6 @@
 {
- "actualizado": "08/12/2026 11:14 UTC",
- "ts": 1796728495,
+ "actualizado": "08/12/2026 11:20 UTC",
+ "ts": 1796728855,
  "descartados": {
   "9:B0DXPS461G": 1796727057,
   "9:B0CSYY2J9J": 1796727057,
@@ -29,21 +29,5 @@
   "4:B0HGG1LFSP": 1796727057,
   "8:B0FPBK1L41": 1796727057
  },
- "chollos": [
-  {
-   "clave": "8:B0DCHM3WM7",
-   "asin": "B0DCHM3WM7",
-   "mercado": "IT",
-   "titulo": "[IT] GLORIOUS GMMK 3 Pro 65% Barebones Kit Custom - US QWERTY",
-   "precio": 42.99,
-   "antes": 168.76,
-   "descuento": 75,
-   "error": true,
-   "categoria": "Videogiochi",
-   "url": "https://www.amazon.it/dp/B0DCHM3WM7",
-   "keepa": "https://keepa.com/#!product/8-B0DCHM3WM7",
-   "stock": 3,
-   "stock_ts": 1796727057
-  }
- ]
+ "chollos": []
 }
