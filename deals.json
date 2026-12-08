@@ -1,6 +1,6 @@
 {
- "actualizado": "08/12/2026 00:00 UTC",
- "ts": 1796688032,
+ "actualizado": "08/12/2026 00:48 UTC",
+ "ts": 1796690905,
  "descartados": {
   "9:B075SFM5C2": 1796688025,
   "9:B0CSYY2J9J": 1796688025,
@@ -45,15 +45,14 @@
    "mercado": "DE",
    "titulo": "[DE] GLORIOUS GMMK 3 PRO HE 75% Tastatur Schwarz - Amerikanische QWERTY-Belegung",
    "precio": 68.99,
-   "antes": 276.34,
+   "antes": 276.23,
    "descuento": 75,
    "error": true,
    "categoria": "Games",
    "url": "https://www.amazon.de/dp/B0DCHHSJX7",
    "keepa": "https://keepa.com/#!product/3-B0DCHHSJX7",
    "stock": 3,
-   "stock_ts": 1796688025,
-   "ventas90": 7
+   "stock_ts": 1796688025
   },
   {
    "clave": "8:B0DCHM3WM7",
@@ -61,15 +60,30 @@
    "mercado": "IT",
    "titulo": "[IT] GLORIOUS GMMK 3 Pro 65% Barebones Kit Custom - US QWERTY",
    "precio": 42.99,
-   "antes": 191.71,
+   "antes": 191.69,
    "descuento": 78,
    "error": true,
    "categoria": "Videogiochi",
    "url": "https://www.amazon.it/dp/B0DCHM3WM7",
    "keepa": "https://keepa.com/#!product/8-B0DCHM3WM7",
    "stock": 3,
-   "stock_ts": 1796688025,
-   "ventas90": 18
+   "stock_ts": 1796688025
+  },
+  {
+   "clave": "3:B0FG8FY3X6",
+   "asin": "B0FG8FY3X6",
+   "mercado": "DE",
+   "titulo": "[DE] Caffè Corsini – Lavazza A Modo Mio Kompatible Kaffeekapseln Classico Italiano, Kräftiger Geschmack, 300 K",
+   "precio": 21.18,
+   "antes": 87.71,
+   "descuento": 76,
+   "error": true,
+   "categoria": "Lebensmittel & Getränke",
+   "url": "https://www.amazon.de/dp/B0FG8FY3X6",
+   "keepa": "https://keepa.com/#!product/3-B0FG8FY3X6",
+   "stock": 10,
+   "stock_ts": 1796690903,
+   "ventas90": 46
   }
  ]
 }
