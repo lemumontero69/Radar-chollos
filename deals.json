@@ -1,6 +1,6 @@
 {
- "actualizado": "08/12/2026 22:22 UTC",
- "ts": 1796768536,
+ "actualizado": "08/12/2026 22:50 UTC",
+ "ts": 1796770221,
  "descartados": {
   "9:B07XJ7CWSW": 1796768419,
   "9:B0HS559FCM": 1796768419,
@@ -49,7 +49,8 @@
   "4:B0HGG1LFSP": 1796768419,
   "8:B001B2L5MS": 1796768419,
   "8:B0FPBK1L41": 1796768419,
-  "9:B0HS85GNVX": 1796768534
+  "9:B0HS85GNVX": 1796768534,
+  "9:B006RJQ3B8": 1796770219
  },
  "chollos": [
   {
@@ -58,7 +59,7 @@
    "mercado": "ES",
    "titulo": "Dual Sistema Smart Tracker Tag, Localizador Bluetooth para Android y iOS, Buscador de Objetos con Google ",
    "precio": 14.99,
-   "antes": 66.92,
+   "antes": 66.89,
    "descuento": 78,
    "error": true,
    "categoria": "Electrónica",
