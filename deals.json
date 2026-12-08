@@ -1,6 +1,6 @@
 {
- "actualizado": "08/12/2026 22:20 UTC",
- "ts": 1796768433,
+ "actualizado": "08/12/2026 22:22 UTC",
+ "ts": 1796768536,
  "descartados": {
   "9:B07XJ7CWSW": 1796768419,
   "9:B0HS559FCM": 1796768419,
@@ -48,7 +48,8 @@
   "4:B0GZRG2K15": 1796768419,
   "4:B0HGG1LFSP": 1796768419,
   "8:B001B2L5MS": 1796768419,
-  "8:B0FPBK1L41": 1796768419
+  "8:B0FPBK1L41": 1796768419,
+  "9:B0HS85GNVX": 1796768534
  },
  "chollos": [
   {
@@ -57,15 +58,14 @@
    "mercado": "ES",
    "titulo": "Dual Sistema Smart Tracker Tag, Localizador Bluetooth para Android y iOS, Buscador de Objetos con Google ",
    "precio": 14.99,
-   "antes": 66.93,
+   "antes": 66.92,
    "descuento": 78,
    "error": true,
    "categoria": "Electrónica",
    "url": "https://www.amazon.es/dp/B0HMZBFFWT",
    "keepa": "https://keepa.com/#!product/9-B0HMZBFFWT",
    "stock": 5,
-   "stock_ts": 1796768419,
-   "ventas90": 5
+   "stock_ts": 1796768419
   }
  ]
 }
