@@ -1,6 +1,6 @@
 {
- "actualizado": "10/12/2026 10:47 UTC",
- "ts": 1796899640,
+ "actualizado": "10/12/2026 11:05 UTC",
+ "ts": 1796900715,
  "descartados": {
   "9:B075R8YW5Y": 1796899632,
   "9:B09T6SK4QC": 1796899632,
@@ -43,7 +43,9 @@
   "9:B008XHV8OO": 1796899632,
   "3:B084NN115Z": 1796899632,
   "4:B00BJS7NIE": 1796899632,
-  "8:B01D1TJUMK": 1796899632
+  "8:B01D1TJUMK": 1796899632,
+  "4:B0HNS9N13Q": 1796900712,
+  "8:B0HNS9N13Q": 1796900712
  },
  "chollos": [
   {
@@ -52,15 +54,14 @@
    "mercado": "IT",
    "titulo": "[IT] Catherine Lansfield Kelso - Set copripiumino reversibile con federe, per letto king size, motivo a quadri",
    "precio": 37.47,
-   "antes": 239.47,
+   "antes": 239.46,
    "descuento": 84,
    "error": true,
    "categoria": "Casa e cucina",
    "url": "https://www.amazon.it/dp/B0DT9Z53RR",
    "keepa": "https://keepa.com/#!product/8-B0DT9Z53RR",
    "stock": 15,
-   "stock_ts": 1796899632,
-   "ventas90": 39
+   "stock_ts": 1796899632
   },
   {
    "clave": "3:B01AW2MYD6",
@@ -68,15 +69,14 @@
    "mercado": "DE",
    "titulo": "[DE] Intellinet 507349 Gigabit Ethernet Singlemode Medienkonverter schwarz",
    "precio": 34.99,
-   "antes": 146.81,
+   "antes": 146.64,
    "descuento": 76,
    "error": true,
    "categoria": "Computer & Zubehör",
    "url": "https://www.amazon.de/dp/B01AW2MYD6",
    "keepa": "https://keepa.com/#!product/3-B01AW2MYD6",
    "stock": 4,
-   "stock_ts": 1796899632,
-   "ventas90": 12
+   "stock_ts": 1796899632
   },
   {
    "clave": "8:B00DHERR8Y",
@@ -91,8 +91,7 @@
    "url": "https://www.amazon.it/dp/B00DHERR8Y",
    "keepa": "https://keepa.com/#!product/8-B00DHERR8Y",
    "stock": 26,
-   "stock_ts": 1796899632,
-   "ventas90": 12
+   "stock_ts": 1796899632
   }
  ]
 }
