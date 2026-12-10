@@ -1,6 +1,6 @@
 {
- "actualizado": "10/12/2026 11:05 UTC",
- "ts": 1796900715,
+ "actualizado": "10/12/2026 11:11 UTC",
+ "ts": 1796901073,
  "descartados": {
   "9:B075R8YW5Y": 1796899632,
   "9:B09T6SK4QC": 1796899632,
@@ -45,7 +45,9 @@
   "4:B00BJS7NIE": 1796899632,
   "8:B01D1TJUMK": 1796899632,
   "4:B0HNS9N13Q": 1796900712,
-  "8:B0HNS9N13Q": 1796900712
+  "8:B0HNS9N13Q": 1796900712,
+  "9:B0HNS9N13Q": 1796900828,
+  "9:B005NHZ97E": 1796901072
  },
  "chollos": [
   {
@@ -69,7 +71,7 @@
    "mercado": "DE",
    "titulo": "[DE] Intellinet 507349 Gigabit Ethernet Singlemode Medienkonverter schwarz",
    "precio": 34.99,
-   "antes": 146.64,
+   "antes": 146.58,
    "descuento": 76,
    "error": true,
    "categoria": "Computer & Zubehör",
@@ -84,7 +86,7 @@
    "mercado": "IT",
    "titulo": "[IT] APS - Cesto Rotondo, in Polipropilene, Diametro: 16 cm, Altezza: 8 cm, Colore: Marrone",
    "precio": 17.35,
-   "antes": 79.56,
+   "antes": 79.55,
    "descuento": 78,
    "error": true,
    "categoria": "Casa e cucina",
