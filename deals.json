@@ -1,6 +1,6 @@
 {
- "actualizado": "17/12/2026 16:29 UTC",
- "ts": 1797524952,
+ "actualizado": "17/12/2026 17:05 UTC",
+ "ts": 1797527103,
  "descartados": {
   "9:B007K78TPO": 1797524943,
   "9:B0DYX12NXK": 1797524943,
@@ -22,36 +22,19 @@
  },
  "chollos": [
   {
-   "clave": "9:B0HN1TZS94",
-   "asin": "B0HN1TZS94",
-   "mercado": "ES",
-   "titulo": "REDMAGIC 12 Pro - Teléfono para videojuegos, 16 GB de RAM y 512 GB de ROM",
-   "precio": 999.0,
-   "antes": 6664.41,
-   "descuento": 85,
-   "error": true,
-   "categoria": "Electrónica",
-   "url": "https://www.amazon.es/dp/B0HN1TZS94",
-   "keepa": "https://keepa.com/#!product/9-B0HN1TZS94",
-   "stock": 128,
-   "stock_ts": 1797524943,
-   "ventas90": 5
-  },
-  {
    "clave": "8:B085R3WQ6M",
    "asin": "B085R3WQ6M",
    "mercado": "IT",
    "titulo": "[IT] serratura centrale per serranda con chiave punzonata",
    "precio": 43.86,
-   "antes": 260.77,
+   "antes": 260.75,
    "descuento": 83,
    "error": true,
    "categoria": "Fai da te",
    "url": "https://www.amazon.it/dp/B085R3WQ6M",
    "keepa": "https://keepa.com/#!product/8-B085R3WQ6M",
    "stock": 1000,
-   "stock_ts": 1797524943,
-   "ventas90": 47
+   "stock_ts": 1797524943
   },
   {
    "clave": "8:B0D1VGDX4Z",
@@ -59,15 +42,14 @@
    "mercado": "IT",
    "titulo": "[IT] ROOM99 Novelia - Tenda con nastro arricciato, 250 x 250 cm, larghezza x altezza per soggiorno Curtain tra",
    "precio": 40.7,
-   "antes": 180.64,
+   "antes": 177.5,
    "descuento": 77,
    "error": true,
    "categoria": "Casa e cucina",
    "url": "https://www.amazon.it/dp/B0D1VGDX4Z",
    "keepa": "https://keepa.com/#!product/8-B0D1VGDX4Z",
    "stock": 1000,
-   "stock_ts": 1797524943,
-   "ventas90": 25
+   "stock_ts": 1797524943
   },
   {
    "clave": "8:B0BVFW7Y27",
@@ -75,15 +57,14 @@
    "mercado": "IT",
    "titulo": "[IT] TODAY Essential - Set di 2 federe 50 x 70 cm, 100% cotone, tinta unita, acciaio",
    "precio": 10.31,
-   "antes": 84.36,
-   "descuento": 88,
+   "antes": 82.36,
+   "descuento": 87,
    "error": true,
    "categoria": "Casa e cucina",
    "url": "https://www.amazon.it/dp/B0BVFW7Y27",
    "keepa": "https://keepa.com/#!product/8-B0BVFW7Y27",
    "stock": 526,
-   "stock_ts": 1797524943,
-   "ventas90": 35
+   "stock_ts": 1797524943
   }
  ]
 }
