@@ -1,6 +1,6 @@
 {
- "actualizado": "17/12/2026 03:02 UTC",
- "ts": 1797476546,
+ "actualizado": "17/12/2026 03:28 UTC",
+ "ts": 1797478112,
  "descartados": {
   "9:B007K78TPO": 1797475590,
   "9:B0DYX12NXK": 1797475590,
@@ -51,7 +51,8 @@
   "4:B076H981YT": 1797475590,
   "8:B007K78TPO": 1797475590,
   "8:B07PMN49KL": 1797475590,
-  "9:B0HPXSH7TN": 1797476544
+  "9:B0HPXSH7TN": 1797476544,
+  "9:B074CDRN32": 1797478110
  },
  "chollos": [
   {
@@ -60,15 +61,14 @@
    "mercado": "IT",
    "titulo": "[IT] ROOM99 Novelia - Tenda con nastro arricciato, 250 x 250 cm, larghezza x altezza per soggiorno Curtain tra",
    "precio": 40.7,
-   "antes": 187.43,
+   "antes": 187.41,
    "descuento": 78,
    "error": true,
    "categoria": "Casa e cucina",
    "url": "https://www.amazon.it/dp/B0D1VGDX4Z",
    "keepa": "https://keepa.com/#!product/8-B0D1VGDX4Z",
    "stock": 1000,
-   "stock_ts": 1797475590,
-   "ventas90": 25
+   "stock_ts": 1797475590
   },
   {
    "clave": "8:B0BVFW7Y27",
@@ -83,8 +83,7 @@
    "url": "https://www.amazon.it/dp/B0BVFW7Y27",
    "keepa": "https://keepa.com/#!product/8-B0BVFW7Y27",
    "stock": 537,
-   "stock_ts": 1797475590,
-   "ventas90": 35
+   "stock_ts": 1797475590
   }
  ]
 }
