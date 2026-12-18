@@ -1,6 +1,6 @@
 {
- "actualizado": "18/12/2026 00:27 UTC",
- "ts": 1797553675,
+ "actualizado": "18/12/2026 00:51 UTC",
+ "ts": 1797555110,
  "descartados": {
   "9:B0DYX12NXK": 1797553668,
   "9:B001Z73KYU": 1797553668,
@@ -12,7 +12,8 @@
   "3:B0CGHXGB59": 1797553668,
   "3:B0G3MGD65L": 1797553668,
   "3:B0G3MJWR82": 1797553668,
-  "4:B07DVT8MBV": 1797553668
+  "4:B07DVT8MBV": 1797553668,
+  "4:B0CW3PBM6N": 1797555108
  },
  "chollos": [
   {
@@ -21,15 +22,14 @@
    "mercado": "IT",
    "titulo": "[IT] serratura centrale per serranda con chiave punzonata",
    "precio": 43.86,
-   "antes": 260.5,
+   "antes": 260.49,
    "descuento": 83,
    "error": true,
    "categoria": "Fai da te",
    "url": "https://www.amazon.it/dp/B085R3WQ6M",
    "keepa": "https://keepa.com/#!product/8-B085R3WQ6M",
    "stock": 1000,
-   "stock_ts": 1797553668,
-   "ventas90": 47
+   "stock_ts": 1797553668
   },
   {
    "clave": "8:B0BVFW7Y27",
@@ -37,15 +37,14 @@
    "mercado": "IT",
    "titulo": "[IT] TODAY Essential - Set di 2 federe 50 x 70 cm, 100% cotone, tinta unita, acciaio",
    "precio": 10.31,
-   "antes": 57.71,
+   "antes": 56.37,
    "descuento": 82,
    "error": true,
    "categoria": "Casa e cucina",
    "url": "https://www.amazon.it/dp/B0BVFW7Y27",
    "keepa": "https://keepa.com/#!product/8-B0BVFW7Y27",
    "stock": 526,
-   "stock_ts": 1797553668,
-   "ventas90": 35
+   "stock_ts": 1797553668
   }
  ]
 }
