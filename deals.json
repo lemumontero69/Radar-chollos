@@ -1,6 +1,6 @@
 {
- "actualizado": "18/12/2026 17:52 UTC",
- "ts": 1797616336,
+ "actualizado": "18/12/2026 17:58 UTC",
+ "ts": 1797616688,
  "descartados": {
   "9:B0C8BX95NC": 1797616327,
   "9:B00DZKYNLO": 1797616327,
@@ -98,7 +98,8 @@
   "9:B07S1VTYMJ": 1797616327,
   "9:B0FTPCVCK8": 1797616327,
   "8:B0CSSZ24L9": 1797616327,
-  "8:B0CB7BWF52": 1797616327
+  "8:B0CB7BWF52": 1797616327,
+  "3:B0G3MTQTKQ": 1797616687
  },
  "chollos": [
   {
@@ -107,15 +108,14 @@
    "mercado": "IT",
    "titulo": "[IT] serratura centrale per serranda con chiave punzonata",
    "precio": 43.86,
-   "antes": 212.75,
+   "antes": 211.89,
    "descuento": 79,
    "error": true,
    "categoria": "Fai da te",
    "url": "https://www.amazon.it/dp/B085R3WQ6M",
    "keepa": "https://keepa.com/#!product/8-B085R3WQ6M",
    "stock": 1000,
-   "stock_ts": 1797616327,
-   "ventas90": 48
+   "stock_ts": 1797616327
   },
   {
    "clave": "8:B0763ZT6ZP",
@@ -123,15 +123,14 @@
    "mercado": "IT",
    "titulo": "[IT] Nutrifree Pangrattato senza Glutine senza Lattosio 500 G, confezione da 5",
    "precio": 5.32,
-   "antes": 24.56,
+   "antes": 24.52,
    "descuento": 78,
    "error": true,
    "categoria": "Alimentari e cura della casa",
    "url": "https://www.amazon.it/dp/B0763ZT6ZP",
    "keepa": "https://keepa.com/#!product/8-B0763ZT6ZP",
    "stock": 1000,
-   "stock_ts": 1797616327,
-   "ventas90": 25
+   "stock_ts": 1797616327
   }
  ]
 }
