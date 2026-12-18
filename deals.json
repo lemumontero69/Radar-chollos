@@ -1,19 +1,22 @@
 {
- "actualizado": "18/12/2026 06:28 UTC",
- "ts": 1797575301,
+ "actualizado": "18/12/2026 12:32 UTC",
+ "ts": 1797597125,
  "descartados": {
-  "9:B0C8BX95NC": 1797573140,
-  "9:B0DYX12NXK": 1797573140,
-  "9:B001Z73KYU": 1797573140,
-  "9:B07S1VTYMJ": 1797573140,
-  "9:B00DZHYR7M": 1797573140,
-  "9:B0HQHGK8BY": 1797573140,
-  "3:B0CGHXGB59": 1797573140,
-  "3:B0G3MGD65L": 1797573140,
-  "3:B0G3MJWR82": 1797573140,
-  "4:B0CW3PBM6N": 1797573140,
-  "9:B001FOPXPM": 1797573735,
-  "8:B0CB7BWF52": 1797575300
+  "9:B0C8BX95NC": 1797597116,
+  "9:B00DZKYNLO": 1797597116,
+  "9:B0DYX12NXK": 1797597116,
+  "9:B0GCCR4HHD": 1797597116,
+  "9:B001Z73KYU": 1797597116,
+  "9:B001FOPXPM": 1797597116,
+  "9:B012WITASK": 1797597116,
+  "9:B07S1VTYMJ": 1797597116,
+  "9:B077TS4B88": 1797597116,
+  "9:B00DZHYR7M": 1797597116,
+  "9:B0HQHGK8BY": 1797597116,
+  "9:B00JUWDD08": 1797597116,
+  "3:B0CGHXGB59": 1797597116,
+  "8:B0CSSZ24L9": 1797597116,
+  "8:B0CB7BWF52": 1797597116
  },
  "chollos": [
   {
@@ -22,14 +25,15 @@
    "mercado": "IT",
    "titulo": "[IT] serratura centrale per serranda con chiave punzonata",
    "precio": 43.86,
-   "antes": 260.3,
+   "antes": 258.66,
    "descuento": 83,
    "error": true,
    "categoria": "Fai da te",
    "url": "https://www.amazon.it/dp/B085R3WQ6M",
    "keepa": "https://keepa.com/#!product/8-B085R3WQ6M",
    "stock": 1000,
-   "stock_ts": 1797573140
+   "stock_ts": 1797597116,
+   "ventas90": 47
   }
  ]
 }
