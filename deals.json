@@ -1,6 +1,6 @@
 {
- "actualizado": "19/12/2026 13:08 UTC",
- "ts": 1797685701,
+ "actualizado": "19/12/2026 13:38 UTC",
+ "ts": 1797687493,
  "descartados": {
   "9:B07PHYRS3G": 1797685690,
   "9:B0HVKHKH83": 1797685690,
@@ -101,5 +101,22 @@
   "3:B0G3MTQTKQ": 1797685690,
   "8:B0CSSZ24L9": 1797685690
  },
- "chollos": []
+ "chollos": [
+  {
+   "clave": "3:B0FG8FY3X6",
+   "asin": "B0FG8FY3X6",
+   "mercado": "DE",
+   "titulo": "[DE] Caffè Corsini – Lavazza A Modo Mio Kompatible Kaffeekapseln Classico Italiano, Kräftiger Geschmack, 300 K",
+   "precio": 20.38,
+   "antes": 90.56,
+   "descuento": 77,
+   "error": true,
+   "categoria": "Lebensmittel & Getränke",
+   "url": "https://www.amazon.de/dp/B0FG8FY3X6",
+   "keepa": "https://keepa.com/#!product/3-B0FG8FY3X6",
+   "stock": 10,
+   "stock_ts": 1797687490,
+   "ventas90": 47
+  }
+ ]
 }
