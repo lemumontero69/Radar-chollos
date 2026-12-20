@@ -1,6 +1,6 @@
 {
- "actualizado": "20/12/2026 19:59 UTC",
- "ts": 1797796766,
+ "actualizado": "20/12/2026 20:41 UTC",
+ "ts": 1797799277,
  "descartados": {
   "9:B01MSNGR8G": 1797796756,
   "9:B07TXHCRV7": 1797796756,
@@ -35,7 +35,8 @@
   "3:B0G3MKSGNZ": 1797796756,
   "3:B0FRYZG2GX": 1797796756,
   "8:B0HM7XJG7H": 1797796756,
-  "8:B0CRRYY363": 1797796756
+  "8:B0CRRYY363": 1797796756,
+  "8:B0CB7BSSDM": 1797799276
  },
  "chollos": [
   {
@@ -44,15 +45,14 @@
    "mercado": "IT",
    "titulo": "[IT] vasalat 101175402_SB5 Guanti da lavoro, grigio/bianco, XL (confezione da 10)",
    "precio": 37.96,
-   "antes": 166.34,
+   "antes": 166.32,
    "descuento": 77,
    "error": true,
    "categoria": "Fai da te",
    "url": "https://www.amazon.it/dp/B08J3TP44L",
    "keepa": "https://keepa.com/#!product/8-B08J3TP44L",
    "stock": 1000,
-   "stock_ts": 1797796756,
-   "ventas90": 49
+   "stock_ts": 1797796756
   },
   {
    "clave": "9:B0BMTYJVGV",
@@ -60,15 +60,14 @@
    "mercado": "ES",
    "titulo": "BigNoseDeer Bonita taza de café de cerámica de vaca con tapa de cuchara, bonita taza divertida de Navidad",
    "precio": 15.99,
-   "antes": 63.98,
+   "antes": 63.14,
    "descuento": 75,
    "error": true,
    "categoria": "Hogar y cocina",
    "url": "https://www.amazon.es/dp/B0BMTYJVGV",
    "keepa": "https://keepa.com/#!product/9-B0BMTYJVGV",
    "stock": 1000,
-   "stock_ts": 1797796756,
-   "ventas90": 24
+   "stock_ts": 1797796756
   }
  ]
 }
