@@ -1,31 +1,15 @@
 {
- "actualizado": "20/12/2026 05:20 UTC",
- "ts": 1797744053,
+ "actualizado": "20/12/2026 10:44 UTC",
+ "ts": 1797763487,
  "descartados": {
-  "9:B0HR13DL3V": 1797742136,
-  "9:B0HR113STF": 1797742136,
-  "9:B00NGJG88A": 1797742136,
-  "9:B0C2Z6MQFV": 1797742136,
-  "9:B09NMK5WT8": 1797742136,
-  "9:B0C2Z727LB": 1797742136,
-  "9:B0C2Z743XW": 1797742136,
-  "9:B07PHYRS3G": 1797742136,
-  "9:B0C2Z9JWZM": 1797742136,
-  "9:B0C2ZCW7JT": 1797742136,
-  "9:B0C2Z8MV4H": 1797742136,
-  "9:B0GS6CTDRD": 1797742136,
-  "9:B0C2ZC97M1": 1797742136,
-  "9:B0C2Z76N4G": 1797742136,
-  "9:B0HQHQ3MCW": 1797742136,
-  "9:B0C2Z6Y6Q9": 1797742136,
-  "9:B0HVJWQSWG": 1797742136,
-  "9:B07DF7GNVZ": 1797742136,
-  "9:B0C2Z6ZQK6": 1797742136,
-  "9:B0HJWDX1Y6": 1797742136,
-  "9:B0009IQYGM": 1797742136,
-  "3:B0HF8K9B3P": 1797742136,
-  "3:B0GH84DZKP": 1797742136,
-  "9:B0D5B5FDND": 1797744051
+  "9:B01MSNGR8G": 1797763482,
+  "9:B00NGJG88A": 1797763482,
+  "9:B09NMK5WT8": 1797763482,
+  "9:B07PHYRS3G": 1797763482,
+  "9:B00UAPFNXE": 1797763482,
+  "3:B0HF8K9B3P": 1797763482,
+  "3:B0FRYZG2GX": 1797763482,
+  "3:B0GH84DZKP": 1797763482
  },
  "chollos": [
   {
@@ -34,14 +18,14 @@
    "mercado": "IT",
    "titulo": "[IT] vasalat 101175402_SB5 Guanti da lavoro, grigio/bianco, XL (confezione da 10)",
    "precio": 37.96,
-   "antes": 166.71,
+   "antes": 166.57,
    "descuento": 77,
    "error": true,
    "categoria": "Fai da te",
    "url": "https://www.amazon.it/dp/B08J3TP44L",
    "keepa": "https://keepa.com/#!product/8-B08J3TP44L",
    "stock": 1000,
-   "stock_ts": 1797742496,
+   "stock_ts": 1797763482,
    "ventas90": 49
   }
  ]
