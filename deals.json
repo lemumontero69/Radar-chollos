@@ -1,6 +1,6 @@
 {
- "actualizado": "20/12/2026 11:06 UTC",
- "ts": 1797764799,
+ "actualizado": "20/12/2026 11:08 UTC",
+ "ts": 1797764923,
  "descartados": {
   "9:B01MSNGR8G": 1797763482,
   "9:B00NGJG88A": 1797763482,
@@ -10,7 +10,8 @@
   "3:B0HF8K9B3P": 1797763482,
   "3:B0FRYZG2GX": 1797763482,
   "3:B0GH84DZKP": 1797763482,
-  "9:B003OAB0FC": 1797764798
+  "9:B003OAB0FC": 1797764798,
+  "9:B0001P0Y6E": 1797764922
  },
  "chollos": [
   {
@@ -19,15 +20,14 @@
    "mercado": "IT",
    "titulo": "[IT] vasalat 101175402_SB5 Guanti da lavoro, grigio/bianco, XL (confezione da 10)",
    "precio": 37.96,
-   "antes": 166.57,
+   "antes": 166.56,
    "descuento": 77,
    "error": true,
    "categoria": "Fai da te",
    "url": "https://www.amazon.it/dp/B08J3TP44L",
    "keepa": "https://keepa.com/#!product/8-B08J3TP44L",
    "stock": 1000,
-   "stock_ts": 1797763482,
-   "ventas90": 49
+   "stock_ts": 1797763482
   }
  ]
 }
