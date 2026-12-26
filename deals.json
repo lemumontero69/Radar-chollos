@@ -1,6 +1,6 @@
 {
- "actualizado": "26/12/2026 08:33 UTC",
- "ts": 1798274000,
+ "actualizado": "26/12/2026 09:03 UTC",
+ "ts": 1798275791,
  "descartados": {
   "9:B000IKNQ80": 1798273989,
   "9:B0HQCQZHH4": 1798273989,
@@ -110,7 +110,17 @@
   "3:B0FPBD5TNM": 1798273989,
   "3:B00B7Z9OD6": 1798273989,
   "4:B005LMPFBQ": 1798273989,
-  "8:B0CB79N1J2": 1798273989
+  "8:B0CB79N1J2": 1798273989,
+  "9:B0HWLV868W": 1798275789,
+  "9:B0HWLV4WQN": 1798275789,
+  "9:B0HWLXWZXB": 1798275789,
+  "9:B0HWLXYLNH": 1798275789,
+  "9:B0HWLXBX6F": 1798275789,
+  "9:B0HWLXZQ1L": 1798275789,
+  "9:B0HWLVQ6TB": 1798275789,
+  "9:B0HWLTXN3S": 1798275789,
+  "9:B005VQASSM": 1798275789,
+  "9:B0DJ8Q9SS5": 1798275789
  },
  "chollos": [
   {
@@ -126,8 +136,7 @@
    "url": "https://www.amazon.it/dp/B01AXOK958",
    "keepa": "https://keepa.com/#!product/8-B01AXOK958",
    "stock": 1000,
-   "stock_ts": 1798273989,
-   "ventas90": 32
+   "stock_ts": 1798273989
   }
  ]
 }
