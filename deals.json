@@ -1,21 +1,53 @@
 {
- "actualizado": "27/12/2026 00:02 UTC",
- "ts": 1798329774,
+ "actualizado": "27/12/2026 02:51 UTC",
+ "ts": 1798339910,
  "descartados": {
-  "9:B0H7S8WQ62": 1798328218,
-  "9:B0HQCQZHH4": 1798328218,
-  "9:B00DYVC488": 1798328218,
-  "9:B0758HZQ7Q": 1798328218,
-  "9:B003FFU6ZG": 1798328218,
-  "9:B08KGPCJZY": 1798328218,
-  "3:B0DG5CMC87": 1798328218,
-  "3:B0CB79N1J2": 1798328218,
-  "3:B00NUI37LS": 1798328218,
-  "3:B0FPBD5TNM": 1798328218,
-  "8:B0CB79N1J2": 1798328218,
-  "9:B074JZV6VS": 1798329053,
-  "3:B0G3Q2SF1Y": 1798329299,
-  "9:B0GJ4L9JL7": 1798329772
+  "9:B0H7S8WQ62": 1798339899,
+  "9:B00DYVC488": 1798339899,
+  "9:B0758HZQ7Q": 1798339899,
+  "9:B0GJ4L9JL7": 1798339899,
+  "9:B003FFU6ZG": 1798339899,
+  "9:B074JZV6VS": 1798339899,
+  "3:B0DG5CMC87": 1798339899,
+  "3:B0CB79N1J2": 1798339899,
+  "3:B00NUI37LS": 1798339899,
+  "3:B0G3Q2SF1Y": 1798339899,
+  "4:B0G34Q3CS2": 1798339899,
+  "8:B0CB79N1J2": 1798339899,
+  "8:B09NZH1B9D": 1798339899
  },
- "chollos": []
+ "chollos": [
+  {
+   "clave": "4:B0FP1XNH8B",
+   "asin": "B0FP1XNH8B",
+   "mercado": "FR",
+   "titulo": "[FR] UniqueMe Protection Écran - pour Apple Watch Series 9/8/7 40/41 mm",
+   "precio": 4.99,
+   "antes": 983.81,
+   "descuento": 99,
+   "error": true,
+   "categoria": "High-Tech",
+   "url": "https://www.amazon.fr/dp/B0FP1XNH8B",
+   "keepa": "https://keepa.com/#!product/4-B0FP1XNH8B",
+   "stock": 10,
+   "stock_ts": 1798339899,
+   "ventas90": 37
+  },
+  {
+   "clave": "8:B0CQ1MYVT3",
+   "asin": "B0CQ1MYVT3",
+   "mercado": "IT",
+   "titulo": "[IT] JIMMY GUM - Guarnizione Paraspifferi Finestre e Porte Nera 6x10 mm - Guarnizione Adesiva Applicabile Fai ",
+   "precio": 13.83,
+   "antes": 75.96,
+   "descuento": 82,
+   "error": true,
+   "categoria": "Fai da te",
+   "url": "https://www.amazon.it/dp/B0CQ1MYVT3",
+   "keepa": "https://keepa.com/#!product/8-B0CQ1MYVT3",
+   "stock": 3,
+   "stock_ts": 1798339899,
+   "ventas90": 27
+  }
+ ]
 }
