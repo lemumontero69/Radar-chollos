@@ -1,21 +1,21 @@
 {
- "actualizado": "27/12/2026 16:57 UTC",
- "ts": 1798390632,
+ "actualizado": "27/12/2026 21:24 UTC",
+ "ts": 1798406689,
  "descartados": {
-  "9:B00DZO0ME2": 1798390623,
-  "9:B00H6TX1PY": 1798390623,
-  "9:B00DYVC488": 1798390623,
-  "9:B08FLZ36M1": 1798390623,
-  "9:B082DGM3C9": 1798390623,
-  "9:B0GJ4L9JL7": 1798390623,
-  "9:B08CMR4WLP": 1798390623,
-  "9:B07NW29LWS": 1798390623,
-  "9:B0F23LFNWC": 1798390623,
-  "3:B0G3MG4DLK": 1798390623,
-  "3:B0G3MJJT36": 1798390623,
-  "3:B0G3MKKSZX": 1798390623,
-  "4:B0FQWS656F": 1798390623,
-  "8:B09NZH1B9D": 1798390623
+  "9:B00DZO0ME2": 1798406678,
+  "9:B00DQ8A27E": 1798406678,
+  "9:B08FLZ36M1": 1798406678,
+  "9:B00DYVC488": 1798406678,
+  "9:B082DGM3C9": 1798406678,
+  "9:B08CMR4WLP": 1798406678,
+  "9:B0GJ4L9JL7": 1798406678,
+  "9:B07NW29LWS": 1798406678,
+  "9:B0F23LFNWC": 1798406678,
+  "3:B0G3MG4DLK": 1798406678,
+  "3:B0G3MJJT36": 1798406678,
+  "3:B0G3MKKSZX": 1798406678,
+  "4:B0FQWS656F": 1798406678,
+  "8:B078J5RK1W": 1798406678
  },
  "chollos": [
   {
@@ -24,14 +24,14 @@
    "mercado": "FR",
    "titulo": "[FR] UniqueMe Protection Écran - pour Apple Watch Series 9/8/7 40/41 mm",
    "precio": 4.99,
-   "antes": 691.82,
+   "antes": 599.67,
    "descuento": 99,
    "error": true,
    "categoria": "High-Tech",
    "url": "https://www.amazon.fr/dp/B0FP1XNH8B",
    "keepa": "https://keepa.com/#!product/4-B0FP1XNH8B",
    "stock": 10,
-   "stock_ts": 1798390623,
+   "stock_ts": 1798406678,
    "ventas90": 37
   },
   {
@@ -40,14 +40,14 @@
    "mercado": "IT",
    "titulo": "[IT] JIMMY GUM - Guarnizione Paraspifferi Finestre e Porte Nera 6x10 mm - Guarnizione Adesiva Applicabile Fai ",
    "precio": 13.83,
-   "antes": 75.94,
-   "descuento": 82,
+   "antes": 74.01,
+   "descuento": 81,
    "error": true,
    "categoria": "Fai da te",
    "url": "https://www.amazon.it/dp/B0CQ1MYVT3",
    "keepa": "https://keepa.com/#!product/8-B0CQ1MYVT3",
    "stock": 3,
-   "stock_ts": 1798390623,
+   "stock_ts": 1798406678,
    "ventas90": 27
   }
  ]
