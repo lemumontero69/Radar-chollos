@@ -1,6 +1,6 @@
 {
- "actualizado": "27/12/2026 10:06 UTC",
- "ts": 1798365962,
+ "actualizado": "27/12/2026 10:23 UTC",
+ "ts": 1798367034,
  "descartados": {
   "9:B00DYVC488": 1798365954,
   "9:B0758HZQ7Q": 1798365954,
@@ -16,7 +16,8 @@
   "4:B0G34Q3CS2": 1798365954,
   "8:B0CB79N1J2": 1798365954,
   "8:B09NZH1B9D": 1798365954,
-  "8:B0FR7Z121L": 1798365954
+  "8:B0FR7Z121L": 1798365954,
+  "3:B0G3MG4DLK": 1798367033
  },
  "chollos": [
   {
@@ -25,15 +26,14 @@
    "mercado": "FR",
    "titulo": "[FR] UniqueMe Protection Écran - pour Apple Watch Series 9/8/7 40/41 mm",
    "precio": 4.99,
-   "antes": 834.02,
+   "antes": 827.81,
    "descuento": 99,
    "error": true,
    "categoria": "High-Tech",
    "url": "https://www.amazon.fr/dp/B0FP1XNH8B",
    "keepa": "https://keepa.com/#!product/4-B0FP1XNH8B",
    "stock": 10,
-   "stock_ts": 1798365954,
-   "ventas90": 37
+   "stock_ts": 1798365954
   },
   {
    "clave": "8:B0CQ1MYVT3",
@@ -48,8 +48,7 @@
    "url": "https://www.amazon.it/dp/B0CQ1MYVT3",
    "keepa": "https://keepa.com/#!product/8-B0CQ1MYVT3",
    "stock": 3,
-   "stock_ts": 1798365954,
-   "ventas90": 27
+   "stock_ts": 1798365954
   }
  ]
 }
