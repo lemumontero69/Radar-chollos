@@ -1,6 +1,6 @@
 {
- "actualizado": "27/12/2026 10:29 UTC",
- "ts": 1798367398,
+ "actualizado": "27/12/2026 10:41 UTC",
+ "ts": 1798368118,
  "descartados": {
   "9:B00DYVC488": 1798365954,
   "9:B0758HZQ7Q": 1798365954,
@@ -32,7 +32,8 @@
   "9:B003OAB0FC": 1798367396,
   "9:B0BYJLGL2G": 1798367396,
   "9:B0DYPFVCDS": 1798367396,
-  "9:B08VQK983T": 1798367396
+  "9:B08VQK983T": 1798367396,
+  "9:B07NW29LWS": 1798368116
  },
  "chollos": [
   {
@@ -41,7 +42,7 @@
    "mercado": "FR",
    "titulo": "[FR] UniqueMe Protection Écran - pour Apple Watch Series 9/8/7 40/41 mm",
    "precio": 4.99,
-   "antes": 825.74,
+   "antes": 821.6,
    "descuento": 99,
    "error": true,
    "categoria": "High-Tech",
